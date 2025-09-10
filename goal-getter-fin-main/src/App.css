@@ -1,0 +1,23 @@
+/* App.css */
+
+.app-container {
+  display: flex;
+  min-height: 100vh; /* full chiều cao màn hình */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px; /* chỉnh độ rộng sidebar */
+  background-color: #f9fafb; /* nền nhẹ để tách biệt */
+  flex-shrink: 0;
+  padding: 1rem;
+  border-right: 1px solid #e5e7eb; /* viền ngăn cách */
+}
+
+/* Nội dung chính */
+.main-content {
+  flex: 1;
+  padding: 1.5rem;
+  margin-left: 0; /* bỏ khoảng cách thừa */
+  text-align: left; /* canh trái thay vì giữa */
+}
