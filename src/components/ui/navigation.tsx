@@ -11,6 +11,7 @@ import {
   Trophy,
   Menu,
   X,
+  Wallet, // 👈 icon cho Assets
 } from "lucide-react";
 
 import {
@@ -25,7 +26,8 @@ const navigationItems = [
   { name: "Dashboard", href: "/", icon: Home },
   { name: "Thêm giao dịch", href: "/add-transaction", icon: PlusCircle },
   { name: "Mục tiêu", href: "/goals", icon: Target },
-  { name: "Săn xu ngay", href: "/challenges", icon: Trophy },
+  { name: "Quản lý tài sản", href: "/assets", icon: Wallet }, // 👈 mục mới
+  { name: "Nhận xu ngay", href: "/challenges", icon: Trophy },
   { name: "Báo cáo", href: "/reports", icon: BarChart3 },
   { name: "AI Chat", href: "/chat", icon: MessageCircle },
 ];

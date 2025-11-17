@@ -173,7 +173,7 @@ export default function Challenges() {
       <div className="flex items-center gap-3">
         <Trophy className="w-8 h-8 text-primary" />
         <div>
-          <h1 className="text-3xl font-bold">Thử thách & Trồng cây</h1>
+          <h1 className="text-3xl font-bold">Hoàn thành thử thách nhận xu ngay</h1>
           <p className="text-muted-foreground">
             Hoàn thành thử thách, chăm sóc cây để nhận xu và đổi thưởng
           </p>
