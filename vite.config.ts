@@ -9,10 +9,19 @@ export default defineConfig(({ mode }) => ({
     host: "::",
     port: 8080,
   },
-  plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
+  plugins: [
+    react(),
+    // chỉ dùng componentTagger khi development
+    ...(mode === "development" ? [componentTagger()] : []),
+  ],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
+  },
+  build: {
+    // Tăng giới hạn size để không bị cảnh báo chunk quá lớn
+    chunkSizeWarningLimit: 1000, // 1000kb = 1MB, bạn có thể chỉnh số khác nếu muốn
+    outDir: "dist", // thư mục output, Vite mặc định cũng là "dist"
   },
 }));
